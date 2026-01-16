@@ -1,0 +1,36 @@
+{
+  "name": "verity",
+  "version": "1.0.0",
+  "description": "Real-time deepfake detection platform",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KpG782/verity.git"
+  },
+  "homepage": "https://github.com/KpG782/verity#readme",
+  "bugs": {
+    "url": "https://github.com/KpG782/verity/issues"
+  },
+  "workspaces": [
+    "frontend",
+    "ml-backend"
+  ],
+  "scripts": {
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd ml-backend/app && python main.py",
+    "build:frontend": "cd frontend && npm run build",
+    "start:frontend": "cd frontend && npm start"
+  },
+  "keywords": [
+    "deepfake",
+    "detection",
+    "ai",
+    "machine-learning",
+    "nextjs",
+    "fastapi",
+    "computer-vision",
+    "pytorch"
+  ],
+  "author": "Ken Patrick Garcia <kenpatrickgarcia@gmail.com>",
+  "license": "MIT"
+}
